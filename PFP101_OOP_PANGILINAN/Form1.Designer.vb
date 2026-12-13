@@ -36,17 +36,22 @@ Partial Class Form1
         WK3B1 = New ToolStripMenuItem()
         WK3C = New ToolStripMenuItem()
         ToolStripMenuItem5 = New ToolStripMenuItem()
+        WK4A = New ToolStripMenuItem()
+        WK4B = New ToolStripMenuItem()
+        WK4B1 = New ToolStripMenuItem()
+        WK4B2 = New ToolStripMenuItem()
+        WK4C = New ToolStripMenuItem()
         ToolStripMenuItem6 = New ToolStripMenuItem()
         ToolStripMenuItem7 = New ToolStripMenuItem()
         ToolStripMenuItem8 = New ToolStripMenuItem()
         ToolStripMenuItem9 = New ToolStripMenuItem()
+        ToolStripMenuItem19 = New ToolStripMenuItem()
         ToolStripMenuItem10 = New ToolStripMenuItem()
-        PlanningToolStripMenuItem = New ToolStripMenuItem()
-        ToolStripMenuItem11 = New ToolStripMenuItem()
+        Week11 = New ToolStripMenuItem()
         WorkingWithNetFrameworkAndMDIToolStripMenuItem = New ToolStripMenuItem()
-        ToolStripMenuItem12 = New ToolStripMenuItem()
+        Week13 = New ToolStripMenuItem()
         ToolStripMenuItem13 = New ToolStripMenuItem()
-        DevelopingDataDrivenApplicationToolStripMenuItem = New ToolStripMenuItem()
+        Week15 = New ToolStripMenuItem()
         PresentationToolStripMenuItem = New ToolStripMenuItem()
         PresentationToolStripMenuItem1 = New ToolStripMenuItem()
         FinalExaminationToolStripMenuItem = New ToolStripMenuItem()
@@ -56,11 +61,6 @@ Partial Class Form1
         mnuExit = New ToolStripMenuItem()
         mnuSBIT2E = New ToolStripMenuItem()
         Pangilinan = New Label()
-        WK4A = New ToolStripMenuItem()
-        WK4C = New ToolStripMenuItem()
-        WK4B = New ToolStripMenuItem()
-        WK4B1 = New ToolStripMenuItem()
-        WK4B2 = New ToolStripMenuItem()
         MenuStrip1.SuspendLayout()
         SuspendLayout()
         ' 
@@ -75,7 +75,7 @@ Partial Class Form1
         ' 
         ' mnuLessons
         ' 
-        mnuLessons.DropDownItems.AddRange(New ToolStripItem() {ToolStripMenuItem2, ToolStripMenuItem3, ToolStripMenuItem4, ToolStripMenuItem5, ToolStripMenuItem6, ToolStripMenuItem7, ToolStripMenuItem8, ToolStripMenuItem9, ToolStripMenuItem10, PlanningToolStripMenuItem, ToolStripMenuItem11, WorkingWithNetFrameworkAndMDIToolStripMenuItem, ToolStripMenuItem12, ToolStripMenuItem13, DevelopingDataDrivenApplicationToolStripMenuItem, PresentationToolStripMenuItem, PresentationToolStripMenuItem1, FinalExaminationToolStripMenuItem, AnimationToolStripMenuItem, mnuExitFromList})
+        mnuLessons.DropDownItems.AddRange(New ToolStripItem() {ToolStripMenuItem2, ToolStripMenuItem3, ToolStripMenuItem4, ToolStripMenuItem5, ToolStripMenuItem6, ToolStripMenuItem7, ToolStripMenuItem8, ToolStripMenuItem9, ToolStripMenuItem19, ToolStripMenuItem10, Week11, WorkingWithNetFrameworkAndMDIToolStripMenuItem, Week13, ToolStripMenuItem13, Week15, PresentationToolStripMenuItem, PresentationToolStripMenuItem1, FinalExaminationToolStripMenuItem, AnimationToolStripMenuItem, mnuExitFromList})
         mnuLessons.Name = "mnuLessons"
         mnuLessons.Size = New Size(60, 20)
         mnuLessons.Text = "Lessons"
@@ -96,25 +96,25 @@ Partial Class Form1
         ' mnuClassesAndObjects
         ' 
         mnuClassesAndObjects.Name = "mnuClassesAndObjects"
-        mnuClassesAndObjects.Size = New Size(180, 22)
+        mnuClassesAndObjects.Size = New Size(178, 22)
         mnuClassesAndObjects.Text = "Classes and Objects"
         ' 
         ' mnuEncapsulation
         ' 
         mnuEncapsulation.Name = "mnuEncapsulation"
-        mnuEncapsulation.Size = New Size(180, 22)
+        mnuEncapsulation.Size = New Size(178, 22)
         mnuEncapsulation.Text = "Encapsulation"
         ' 
         ' mnuInheritance
         ' 
         mnuInheritance.Name = "mnuInheritance"
-        mnuInheritance.Size = New Size(180, 22)
+        mnuInheritance.Size = New Size(178, 22)
         mnuInheritance.Text = "Inheritance"
         ' 
         ' mnuPolymorphism
         ' 
         mnuPolymorphism.Name = "mnuPolymorphism"
-        mnuPolymorphism.Size = New Size(180, 22)
+        mnuPolymorphism.Size = New Size(178, 22)
         mnuPolymorphism.Text = "Polymorphism"
         ' 
         ' ToolStripMenuItem4
@@ -140,7 +140,7 @@ Partial Class Form1
         ' WK3B1
         ' 
         WK3B1.Name = "WK3B1"
-        WK3B1.Size = New Size(180, 22)
+        WK3B1.Size = New Size(125, 22)
         WK3B1.Text = "Keywords"
         ' 
         ' WK3C
@@ -155,6 +155,37 @@ Partial Class Form1
         ToolStripMenuItem5.Name = "ToolStripMenuItem5"
         ToolStripMenuItem5.Size = New Size(384, 22)
         ToolStripMenuItem5.Text = "4) Planning Applications and Designing Interfaces"
+        ' 
+        ' WK4A
+        ' 
+        WK4A.Name = "WK4A"
+        WK4A.Size = New Size(188, 22)
+        WK4A.Text = "VB.Net Basic Controls"
+        ' 
+        ' WK4B
+        ' 
+        WK4B.DropDownItems.AddRange(New ToolStripItem() {WK4B1, WK4B2})
+        WK4B.Name = "WK4B"
+        WK4B.Size = New Size(188, 22)
+        WK4B.Text = "Control Properties"
+        ' 
+        ' WK4B1
+        ' 
+        WK4B1.Name = "WK4B1"
+        WK4B1.Size = New Size(164, 22)
+        WK4B1.Text = "Control Methods"
+        ' 
+        ' WK4B2
+        ' 
+        WK4B2.Name = "WK4B2"
+        WK4B2.Size = New Size(164, 22)
+        WK4B2.Text = "Control Events"
+        ' 
+        ' WK4C
+        ' 
+        WK4C.Name = "WK4C"
+        WK4C.Size = New Size(188, 22)
+        WK4C.Text = "Basic Controls"
         ' 
         ' ToolStripMenuItem6
         ' 
@@ -180,23 +211,23 @@ Partial Class Form1
         ToolStripMenuItem9.Size = New Size(384, 22)
         ToolStripMenuItem9.Text = "8) Working with Controls and Properties"
         ' 
+        ' ToolStripMenuItem19
+        ' 
+        ToolStripMenuItem19.Name = "ToolStripMenuItem19"
+        ToolStripMenuItem19.Size = New Size(384, 22)
+        ToolStripMenuItem19.Text = "9) Midterm Examinations"
+        ' 
         ' ToolStripMenuItem10
         ' 
         ToolStripMenuItem10.Name = "ToolStripMenuItem10"
         ToolStripMenuItem10.Size = New Size(384, 22)
-        ToolStripMenuItem10.Text = "9) Midterm Examinations"
+        ToolStripMenuItem10.Text = "10) Debugging and Tracing"
         ' 
-        ' PlanningToolStripMenuItem
+        ' Week11
         ' 
-        PlanningToolStripMenuItem.Name = "PlanningToolStripMenuItem"
-        PlanningToolStripMenuItem.Size = New Size(384, 22)
-        PlanningToolStripMenuItem.Text = "10) Debugging and Tracing"
-        ' 
-        ' ToolStripMenuItem11
-        ' 
-        ToolStripMenuItem11.Name = "ToolStripMenuItem11"
-        ToolStripMenuItem11.Size = New Size(384, 22)
-        ToolStripMenuItem11.Text = "11) Working with .Net Framework and MDI"
+        Week11.Name = "Week11"
+        Week11.Size = New Size(384, 22)
+        Week11.Text = "11) Working with .Net Framework and MDI"
         ' 
         ' WorkingWithNetFrameworkAndMDIToolStripMenuItem
         ' 
@@ -204,11 +235,11 @@ Partial Class Form1
         WorkingWithNetFrameworkAndMDIToolStripMenuItem.Size = New Size(384, 22)
         WorkingWithNetFrameworkAndMDIToolStripMenuItem.Text = "12) Working with .Net Framework and MDI"
         ' 
-        ' ToolStripMenuItem12
+        ' Week13
         ' 
-        ToolStripMenuItem12.Name = "ToolStripMenuItem12"
-        ToolStripMenuItem12.Size = New Size(384, 22)
-        ToolStripMenuItem12.Text = "13) Database Connection"
+        Week13.Name = "Week13"
+        Week13.Size = New Size(384, 22)
+        Week13.Text = "13) Database Connection"
         ' 
         ' ToolStripMenuItem13
         ' 
@@ -216,11 +247,11 @@ Partial Class Form1
         ToolStripMenuItem13.Size = New Size(384, 22)
         ToolStripMenuItem13.Text = "14) Developing Data Driven Application "
         ' 
-        ' DevelopingDataDrivenApplicationToolStripMenuItem
+        ' Week15
         ' 
-        DevelopingDataDrivenApplicationToolStripMenuItem.Name = "DevelopingDataDrivenApplicationToolStripMenuItem"
-        DevelopingDataDrivenApplicationToolStripMenuItem.Size = New Size(384, 22)
-        DevelopingDataDrivenApplicationToolStripMenuItem.Text = "15) Developing Data Driven Application "
+        Week15.Name = "Week15"
+        Week15.Size = New Size(384, 22)
+        Week15.Text = "15) Developing Data Driven Application "
         ' 
         ' PresentationToolStripMenuItem
         ' 
@@ -273,54 +304,27 @@ Partial Class Form1
         ' Pangilinan
         ' 
         Pangilinan.AutoSize = True
-        Pangilinan.Location = New Point(485, 9)
+        Pangilinan.Location = New Point(556, 24)
         Pangilinan.Name = "Pangilinan"
-        Pangilinan.Size = New Size(212, 15)
+        Pangilinan.Size = New Size(244, 19)
         Pangilinan.TabIndex = 1
         Pangilinan.Text = "Pangilinan, Joseph Benjamin D. Project"
         ' 
-        ' WK4A
-        ' 
-        WK4A.Name = "WK4A"
-        WK4A.Size = New Size(188, 22)
-        WK4A.Text = "VB.Net Basic Controls"
-        ' 
-        ' WK4C
-        ' 
-        WK4C.Name = "WK4C"
-        WK4C.Size = New Size(188, 22)
-        WK4C.Text = "Basic Controls"
-        ' 
-        ' WK4B
-        ' 
-        WK4B.DropDownItems.AddRange(New ToolStripItem() {WK4B1, WK4B2})
-        WK4B.Name = "WK4B"
-        WK4B.Size = New Size(188, 22)
-        WK4B.Text = "Control Properties"
-        ' 
-        ' WK4B1
-        ' 
-        WK4B1.Name = "WK4B1"
-        WK4B1.Size = New Size(164, 22)
-        WK4B1.Text = "Control Methods"
-        ' 
-        ' WK4B2
-        ' 
-        WK4B2.Name = "WK4B2"
-        WK4B2.Size = New Size(164, 22)
-        WK4B2.Text = "Control Events"
-        ' 
         ' Form1
         ' 
-        AutoScaleDimensions = New SizeF(7F, 15F)
+        AutoScaleDimensions = New SizeF(7F, 17F)
         AutoScaleMode = AutoScaleMode.Font
-        BackColor = SystemColors.Control
-        ClientSize = New Size(800, 450)
+        BackColor = Color.White
+        ClientSize = New Size(800, 510)
         Controls.Add(Pangilinan)
         Controls.Add(MenuStrip1)
+        Font = New Font("Segoe UI", 10F)
+        IsMdiContainer = True
         MainMenuStrip = MenuStrip1
         Name = "Form1"
+        StartPosition = FormStartPosition.CenterScreen
         Text = "PFP101 - OOP"
+        WindowState = FormWindowState.Maximized
         MenuStrip1.ResumeLayout(False)
         MenuStrip1.PerformLayout()
         ResumeLayout(False)
@@ -337,18 +341,18 @@ Partial Class Form1
     Friend WithEvents ToolStripMenuItem7 As ToolStripMenuItem
     Friend WithEvents ToolStripMenuItem8 As ToolStripMenuItem
     Friend WithEvents ToolStripMenuItem9 As ToolStripMenuItem
-    Friend WithEvents ToolStripMenuItem10 As ToolStripMenuItem
-    Friend WithEvents ToolStripMenuItem11 As ToolStripMenuItem
+    Friend WithEvents ToolStripMenuItem19 As ToolStripMenuItem
+    Friend WithEvents Week11 As ToolStripMenuItem
     Friend WithEvents mnuHelp As ToolStripMenuItem
     Friend WithEvents mnuExit As ToolStripMenuItem
     Friend WithEvents mnuSBIT2E As ToolStripMenuItem
-    Friend WithEvents PlanningToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents ToolStripMenuItem10 As ToolStripMenuItem
     Friend WithEvents mnuClassesAndObjects As ToolStripMenuItem
     Friend WithEvents mnuEncapsulation As ToolStripMenuItem
     Friend WithEvents WorkingWithNetFrameworkAndMDIToolStripMenuItem As ToolStripMenuItem
-    Friend WithEvents ToolStripMenuItem12 As ToolStripMenuItem
+    Friend WithEvents Week13 As ToolStripMenuItem
     Friend WithEvents ToolStripMenuItem13 As ToolStripMenuItem
-    Friend WithEvents DevelopingDataDrivenApplicationToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents Week15 As ToolStripMenuItem
     Friend WithEvents PresentationToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents PresentationToolStripMenuItem1 As ToolStripMenuItem
     Friend WithEvents FinalExaminationToolStripMenuItem As ToolStripMenuItem

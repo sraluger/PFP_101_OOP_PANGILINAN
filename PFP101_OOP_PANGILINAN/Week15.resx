@@ -1,0 +1,248 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!--
+    Microsoft ResX Schema
+
+    Version 2.0
+
+    The primary goals of this format is to allow a simple XML format
+    that is mostly human readable. The generation and parsing of the
+    various data types are done through the TypeConverter classes
+    associated with the data types.
+
+    Example:
+
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+
+    There are any number of "resheader" rows that contain simple
+    name/value pairs.
+
+    Each data row contains a name, and value. The row also contains a
+    type or mimetype. Type corresponds to a .NET class that support
+    text/value conversion through the TypeConverter architecture.
+    Classes that don't support this are serialized and stored with the
+    mimetype set.
+
+    The mimetype is used for serialized objects, and tells the
+    ResXResourceReader how to depersist the object. This is currently not
+    extensible. For a given mimetype the value must be set accordingly:
+
+    Note - application/x-microsoft.net.object.binary.base64 is the format
+    that the ResXResourceWriter will generate, however the reader can
+    read any of the formats listed below.
+
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="RichTextBox1.Text" xml:space="preserve">
+    <value>WEEK 14–15: DEVELOPING DATA-DRIVEN APPLICATIONS
+1. Data-Driven Applications
+
+A Data-Driven Application is an application that uses data from a database to perform its functions.
+
+The presentation focuses on creating data-driven applications and working with DataSets and DataRows.
+
+2. Business Objects
+
+Business Objects are reusable objects that contain business-related data and functionality.
+
+Builder – An object responsible for constructing View Models.
+
+Important Points:
+- One Builder can be created for each logical unit, such as Orders or Users.
+- Each unit can contain multiple View Models.
+- A Builder can retrieve data through one or more standard Business Objects.
+The presentation also discusses taking only the necessary data from Business Objects when building View Models.
+
+3. DataSet
+
+A DataSet stores data retrieved from a database in memory.
+
+It can contain multiple DataTables and their records.
+
+DataAdapter.Fill() retrieves records from a database and places them into a DataSet.
+
+Example:
+
+da = New OleDb.OleDbDataAdapter(sql, con)
+
+da.Fill(ds, "AddressBook")
+
+Explanation:
+- da – DataAdapter.
+- sql – SQL query.
+- con – Database connection.
+- ds – DataSet.
+- AddressBook – Name identifying the table in the DataSet.
+4. DataTable
+
+A DataTable represents a table of data inside a DataSet.
+
+It contains rows and columns.
+
+Important Methods:
+- Add() – Adds a table to the collection.
+- Remove() – Removes a table from the collection.
+5. DataRow
+
+A DataRow represents an individual record inside a DataTable.
+
+To create a new DataRow, use NewRow().
+
+After assigning values, use Rows.Add() to insert the row.
+
+AcceptChanges() commits changes to the DataSet's change-tracking state.
+
+6. Handling NULL Values
+
+A NULL value represents information that is unknown or missing in a database.
+
+It is different from zero or an empty string.
+
+NULL and Three-Valued Logic:
+
+When NULL values are involved, comparisons can produce three possible results:
+- True
+- False
+- Unknown
+Important Rules:
+- Two NULL values are not considered equal.
+- Arithmetic operations involving NULL produce NULL.
+7. Adding and Deleting Rows
+
+After retrieving data, programmers can manipulate records before sending changes back to the database.
+
+Operations include:
+- Adding new DataRow objects.
+- Updating existing DataRow objects.
+- Deleting individual DataRow objects.
+In Windows Forms, data binding can handle transferring changes from data-bound controls to the DataSet.
+
+8. Navigating Through a DataSet
+
+You can navigate through database records by increasing or decreasing the row number.
+- Incrementing moves to the next row.
+- Decrementing moves to the previous row.
+9. Updating the Database Using DataAdapter
+
+The Update() method sends changes from a DataSet back to the database.
+
+Example:
+
+da.Update(ds, "AddressBook")
+
+Three Commands Used by DataAdapter:
+- InsertCommand – Inserts new records.
+- UpdateCommand – Updates existing records.
+- DeleteCommand – Deletes records.
+Important: The appropriate commands must be configured before calling Update(). Otherwise, an exception may occur.
+
+10. UpdatedRowSource
+
+UpdatedRowSource is a property of a DbCommand object.
+
+It controls how values returned from the database are applied back to the changed row in the DataSet.
+
+It determines whether output parameters are ignored or applied and whether the first returned row is applied to the changed DataRow.
+
+11. Refreshing a DataSet
+
+Calling Fill() again can refresh the DataSet with current database information.
+
+It:
+- Adds new records.
+- Updates existing records.
+- Uses primary key values to determine whether a record already exists.
+12. Identity Columns
+
+An Identity Column automatically provides a unique integer value for records within a database table on a particular server.
+
+Important Points:
+- Generates unique integer values within its database scope.
+- Does not guarantee worldwide uniqueness across multiple servers.
+- A GUID or UNIQUEIDENTIFIER can be considered when globally unique identifiers are needed.</value>
+  </data>
+</root>

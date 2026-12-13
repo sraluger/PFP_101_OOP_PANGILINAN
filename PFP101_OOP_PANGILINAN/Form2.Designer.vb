@@ -32,48 +32,53 @@ Partial Class Week1
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(12, 9)
+        Label1.Location = New Point(12, 10)
         Label1.Name = "Label1"
-        Label1.Size = New Size(70, 15)
+        Label1.Size = New Size(82, 19)
         Label1.TabIndex = 0
         Label1.Text = "Orientation:"
         ' 
         ' RichTextBox1
         ' 
-        RichTextBox1.Location = New Point(12, 27)
+        RichTextBox1.Location = New Point(12, 31)
         RichTextBox1.Name = "RichTextBox1"
-        RichTextBox1.Size = New Size(378, 335)
+        RichTextBox1.Size = New Size(378, 379)
         RichTextBox1.TabIndex = 1
         RichTextBox1.Text = ""
         ' 
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(12, 30)
+        Label2.Location = New Point(12, 34)
         Label2.Name = "Label2"
-        Label2.Size = New Size(127, 15)
+        Label2.Size = New Size(150, 19)
         Label2.TabIndex = 3
         Label2.Text = "Quezon City University"
         ' 
         ' Label3
         ' 
         Label3.AutoSize = True
-        Label3.Location = New Point(15, 58)
+        Label3.Location = New Point(15, 66)
         Label3.Name = "Label3"
-        Label3.Size = New Size(375, 135)
+        Label3.Size = New Size(435, 171)
         Label3.TabIndex = 4
         Label3.Text = resources.GetString("Label3.Text")
         ' 
         ' Week1
         ' 
-        AutoScaleDimensions = New SizeF(7F, 15F)
+        AutoScaleDimensions = New SizeF(7F, 17F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(800, 450)
+        BackColor = Color.FromArgb(CByte(244), CByte(246), CByte(250))
+        ClientSize = New Size(800, 510)
         Controls.Add(Label3)
         Controls.Add(Label2)
         Controls.Add(RichTextBox1)
         Controls.Add(Label1)
+        Font = New Font("Segoe UI", 10F)
+        MaximizeBox = False
         Name = "Week1"
+        ShowIcon = False
+        StartPosition = FormStartPosition.CenterParent
         Text = "Week 1"
         ResumeLayout(False)
         PerformLayout()
